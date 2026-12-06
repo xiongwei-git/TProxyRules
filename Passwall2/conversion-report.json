@@ -46,7 +46,7 @@
     ]
   },
   "GlobalAI.list": {
-    "domains": 321,
+    "domains": 323,
     "ips": 6,
     "skipped": [
       {
@@ -165,17 +165,17 @@
         "reason": "No equivalent in domain_list/ip_list"
       },
       {
-        "line": 522,
+        "line": 524,
         "rule": "PROCESS-NAME,Windsurf",
         "reason": "No equivalent in domain_list/ip_list"
       },
       {
-        "line": 523,
+        "line": 525,
         "rule": "PROCESS-NAME,Windsurf.exe",
         "reason": "No equivalent in domain_list/ip_list"
       },
       {
-        "line": 524,
+        "line": 526,
         "rule": "PROCESS-NAME,windsurf",
         "reason": "No equivalent in domain_list/ip_list"
       }
