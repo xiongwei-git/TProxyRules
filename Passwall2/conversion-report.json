@@ -289,6 +289,11 @@
     "ips": 0,
     "skipped": []
   },
+  "personal/personalGlobalAI.list": {
+    "domains": 1,
+    "ips": 0,
+    "skipped": []
+  },
   "personal/personalNodeTest.list": {
     "domains": 1,
     "ips": 0,
