@@ -46,131 +46,131 @@
     ]
   },
   "GlobalAI.list": {
-    "domains": 446,
+    "domains": 486,
     "ips": 6,
     "skipped": [
       {
-        "line": 52,
+        "line": 58,
         "rule": "PROCESS-NAME,Claude",
         "reason": "No equivalent in domain_list/ip_list"
       },
       {
-        "line": 53,
+        "line": 59,
         "rule": "PROCESS-NAME,Claude.exe",
         "reason": "No equivalent in domain_list/ip_list"
       },
       {
-        "line": 54,
+        "line": 60,
         "rule": "PROCESS-NAME,claude",
         "reason": "No equivalent in domain_list/ip_list"
       },
       {
-        "line": 55,
+        "line": 61,
         "rule": "PROCESS-NAME,claude.exe",
         "reason": "No equivalent in domain_list/ip_list"
       },
       {
-        "line": 56,
+        "line": 62,
         "rule": "PROCESS-NAME,cowork-svc.exe",
         "reason": "No equivalent in domain_list/ip_list"
       },
       {
-        "line": 61,
+        "line": 67,
         "rule": "IP-ASN,399358,no-resolve",
         "reason": "No equivalent in domain_list/ip_list"
       },
       {
-        "line": 97,
+        "line": 103,
         "rule": "PROCESS-NAME,Augment",
         "reason": "No equivalent in domain_list/ip_list"
       },
       {
-        "line": 98,
+        "line": 104,
         "rule": "PROCESS-NAME,Augment.exe",
         "reason": "No equivalent in domain_list/ip_list"
       },
       {
-        "line": 99,
+        "line": 105,
         "rule": "PROCESS-NAME,augment",
         "reason": "No equivalent in domain_list/ip_list"
       },
       {
-        "line": 224,
+        "line": 248,
         "rule": "PROCESS-NAME,Cursor",
         "reason": "No equivalent in domain_list/ip_list"
       },
       {
-        "line": 225,
+        "line": 249,
         "rule": "PROCESS-NAME,Cursor.exe",
         "reason": "No equivalent in domain_list/ip_list"
       },
       {
-        "line": 226,
+        "line": 250,
         "rule": "PROCESS-NAME,cursor",
         "reason": "No equivalent in domain_list/ip_list"
       },
       {
-        "line": 327,
+        "line": 354,
         "rule": "PROCESS-NAME,Antigravity",
         "reason": "No equivalent in domain_list/ip_list"
       },
       {
-        "line": 328,
+        "line": 355,
         "rule": "PROCESS-NAME,Antigravity.exe",
         "reason": "No equivalent in domain_list/ip_list"
       },
       {
-        "line": 329,
+        "line": 356,
         "rule": "PROCESS-NAME,antigravity",
         "reason": "No equivalent in domain_list/ip_list"
       },
       {
-        "line": 533,
+        "line": 605,
         "rule": "PROCESS-NAME,ChatGPT",
         "reason": "No equivalent in domain_list/ip_list"
       },
       {
-        "line": 534,
+        "line": 606,
         "rule": "PROCESS-NAME,ChatGPT.exe",
         "reason": "No equivalent in domain_list/ip_list"
       },
       {
-        "line": 535,
+        "line": 607,
         "rule": "PROCESS-NAME,Codex",
         "reason": "No equivalent in domain_list/ip_list"
       },
       {
-        "line": 536,
+        "line": 608,
         "rule": "PROCESS-NAME,Codex.exe",
         "reason": "No equivalent in domain_list/ip_list"
       },
       {
-        "line": 537,
+        "line": 609,
         "rule": "PROCESS-NAME,chatgpt",
         "reason": "No equivalent in domain_list/ip_list"
       },
       {
-        "line": 538,
+        "line": 610,
         "rule": "PROCESS-NAME,codex",
         "reason": "No equivalent in domain_list/ip_list"
       },
       {
-        "line": 545,
+        "line": 617,
         "rule": "IP-ASN,401518,no-resolve",
         "reason": "No equivalent in domain_list/ip_list"
       },
       {
-        "line": 732,
+        "line": 833,
         "rule": "PROCESS-NAME,Windsurf",
         "reason": "No equivalent in domain_list/ip_list"
       },
       {
-        "line": 733,
+        "line": 834,
         "rule": "PROCESS-NAME,Windsurf.exe",
         "reason": "No equivalent in domain_list/ip_list"
       },
       {
-        "line": 734,
+        "line": 835,
         "rule": "PROCESS-NAME,windsurf",
         "reason": "No equivalent in domain_list/ip_list"
       }
