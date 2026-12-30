@@ -191,6 +191,9 @@ domain:flova.ai
 domain:gamma.app
 domain:genspark.ai
 full:aisandbox-pa-webchannel.clients6.google.com
+full:antigravity-cli-auto-updater-974169037036.us-central1.run.app
+full:jetski-webchannel.googleapis.com
+full:lh3.googleusercontent.com
 domain:ai.google.dev
 domain:ai.studio
 domain:aistudio.google.com
@@ -243,6 +246,7 @@ domain:flow.google.com
 domain:g.ai
 domain:gemini.gstatic.com
 domain:gemma.ai
+domain:google.ai
 domain:jules.google
 domain:jules.google.com
 domain:labs.google

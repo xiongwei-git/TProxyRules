@@ -46,7 +46,7 @@
     ]
   },
   "GlobalAI.list": {
-    "domains": 492,
+    "domains": 496,
     "ips": 6,
     "skipped": [
       {
@@ -110,67 +110,77 @@
         "reason": "No equivalent in domain_list/ip_list"
       },
       {
-        "line": 354,
+        "line": 357,
         "rule": "PROCESS-NAME,Antigravity",
         "reason": "No equivalent in domain_list/ip_list"
       },
       {
-        "line": 355,
+        "line": 358,
         "rule": "PROCESS-NAME,Antigravity.exe",
         "reason": "No equivalent in domain_list/ip_list"
       },
       {
-        "line": 356,
+        "line": 359,
+        "rule": "PROCESS-NAME,agy",
+        "reason": "No equivalent in domain_list/ip_list"
+      },
+      {
+        "line": 360,
+        "rule": "PROCESS-NAME,agy.exe",
+        "reason": "No equivalent in domain_list/ip_list"
+      },
+      {
+        "line": 361,
         "rule": "PROCESS-NAME,antigravity",
         "reason": "No equivalent in domain_list/ip_list"
       },
       {
-        "line": 611,
+        "line": 617,
         "rule": "PROCESS-NAME,ChatGPT",
         "reason": "No equivalent in domain_list/ip_list"
       },
       {
-        "line": 612,
+        "line": 618,
         "rule": "PROCESS-NAME,ChatGPT.exe",
         "reason": "No equivalent in domain_list/ip_list"
       },
       {
-        "line": 613,
+        "line": 619,
         "rule": "PROCESS-NAME,Codex",
         "reason": "No equivalent in domain_list/ip_list"
       },
       {
-        "line": 614,
+        "line": 620,
         "rule": "PROCESS-NAME,Codex.exe",
         "reason": "No equivalent in domain_list/ip_list"
       },
       {
-        "line": 615,
+        "line": 621,
         "rule": "PROCESS-NAME,chatgpt",
         "reason": "No equivalent in domain_list/ip_list"
       },
       {
-        "line": 616,
+        "line": 622,
         "rule": "PROCESS-NAME,codex",
         "reason": "No equivalent in domain_list/ip_list"
       },
       {
-        "line": 623,
+        "line": 629,
         "rule": "IP-ASN,401518,no-resolve",
         "reason": "No equivalent in domain_list/ip_list"
       },
       {
-        "line": 839,
+        "line": 845,
         "rule": "PROCESS-NAME,Windsurf",
         "reason": "No equivalent in domain_list/ip_list"
       },
       {
-        "line": 840,
+        "line": 846,
         "rule": "PROCESS-NAME,Windsurf.exe",
         "reason": "No equivalent in domain_list/ip_list"
       },
       {
-        "line": 841,
+        "line": 847,
         "rule": "PROCESS-NAME,windsurf",
         "reason": "No equivalent in domain_list/ip_list"
       }
