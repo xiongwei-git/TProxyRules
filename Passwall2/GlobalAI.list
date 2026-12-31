@@ -1,11 +1,14 @@
 # Generated from Loon/GlobalAI.list; do not edit here.
 domain:302.ai
+domain:acestudio.ai
+domain:tdacestudio.com
 domain:agentclientprotocol.com
 domain:firefly.adobe.com
 domain:firefly.adobe.io
 full:api.inferera.com
 domain:aihubmix.com
 domain:aiva.ai
+domain:akool.com
 full:aws-language-servers.us-east-1.amazonaws.com
 full:aws-toolkit-language-servers.amazonaws.com
 full:client-telemetry.us-east-1.amazonaws.com
@@ -64,6 +67,7 @@ datadog
 sentry
 sift
 domain:anythingllm.com
+domain:arcads.ai
 domain:artificialanalysis.ai
 domain:augmentcode.com
 full:speech.azure.us
@@ -76,6 +80,7 @@ domain:beatoven.ai
 full:prompt-to-audio.lovable.app
 domain:bfl.ai
 domain:bolt.new
+domain:boomy.com
 domain:abtestvm-sg.bytedance.com
 domain:bytegate-sg.byteintlapi.com
 domain:byteoversea.com
@@ -84,12 +89,11 @@ domain:ciciai.com
 domain:ciciaicdn.com
 domain:coze.com
 domain:dola.com
-domain:lf3-static.bytednsdoc.com
 domain:marscode.com
 domain:sf16-short-sg.bytedapm.com
-domain:starling.zijieapi.com
 domain:trae-api-sg.mchost.guru
 domain:trae.ai
+domain:traecdn.ai
 domain:tron-sg.bytelemon.com
 full:ark.ap-southeast.bytepluses.com
 full:ark-acg-ap-southeast-1.tos-ap-southeast-1.volces.com
@@ -144,12 +148,18 @@ full:gateway.bingviz.microsoft.net
 full:gateway.bingviz.microsoftapp.net
 full:origin-tracker.githubusercontent.com
 domain:copilot-stg.com
+domain:creatify.ai
 domain:crewai.com
 domain:cursor-cdn.com
 domain:cursor.com
 domain:cursor.sh
 domain:cursorapi.com
 domain:cursorvm.com
+full:d-id-animations-prod.s3.us-west-2.amazonaws.com
+full:d-id-clips-prod.s3.us-west-2.amazonaws.com
+full:d-id-public-bucket.s3.us-west-2.amazonaws.com
+full:d-id-talks-prod.s3.us-west-2.amazonaws.com
+domain:d-id.com
 domain:deepgram.com
 domain:deepinfra.com
 domain:descript.com
@@ -185,8 +195,12 @@ domain:fal.ai
 domain:fal.media
 domain:fal.run
 domain:falrun.com
+full:weave.figma.com
+domain:weavy.ai
 domain:fireworks.ai
 domain:fish.audio
+domain:flora.ai
+domain:florafauna.ai
 domain:flova.ai
 domain:gamma.app
 domain:genspark.ai
@@ -280,6 +294,7 @@ domain:h2o.ai
 domain:hailuoai.video
 domain:happyhorse.com
 domain:happywan.com
+domain:hedra.com
 domain:hermes-agent.nousresearch.com
 domain:heygen.ai
 domain:heygen.com
@@ -304,6 +319,10 @@ full:tempfile.redpandaai.co
 domain:kilo.ai
 domain:kilo.codes
 domain:kiro.dev
+full:arpeggi-prod-public.s3.us-west-2.amazonaws.com
+domain:arpeggi.io
+domain:kits.ai
+domain:kitsstorage.com
 domain:krea.ai
 domain:langchain.com
 domain:leonardo.ai
@@ -336,7 +355,11 @@ domain:metaaivm.com
 domain:muse.ai
 domain:vibes.ai
 domain:midjourney.com
+domain:captions-cdn.xyz
+domain:captions.ai
+domain:mirage.app
 domain:mistral.ai
+domain:mubert.com
 domain:mureka.ai
 domain:murf.ai
 domain:musicgpt.com
@@ -402,6 +425,7 @@ domain:openclaw.ai
 domain:opencode.ai
 domain:openrouter.ai
 domain:openspec.dev
+domain:opus.pro
 domain:otter.ai
 full:ppl-ai-file-upload.s3.amazonaws.com
 full:pplx-res.cloudinary.com
@@ -414,6 +438,7 @@ domain:pixverse.ai
 domain:plannotator.ai
 domain:poe.com
 domain:poecdn.net
+domain:pollo.ai
 domain:qoder.com
 domain:rask.ai
 domain:recraft.ai
@@ -425,6 +450,9 @@ domain:repl.it
 domain:replit.app
 domain:replit.com
 domain:replit.dev
+full:rh-hk-canvas-files.xiaoyaoyou.com
+full:rh-hk-images.xiaoyaoyou.com
+domain:runninghub.ai
 domain:runway.com
 domain:runwayml.com
 full:dnznrvs05pmza.cloudfront.net
@@ -443,6 +471,8 @@ domain:speechify.com
 full:us-central1-speechifymobile.cloudfunctions.net
 domain:stability.ai
 domain:stableaudio.com
+domain:submagic.co
+domain:submagic.pro
 domain:suno.ai
 domain:suno.com
 domain:synthesia.io
