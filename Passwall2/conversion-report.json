@@ -295,7 +295,7 @@
     "skipped": []
   },
   "personal/personalGlobalAI.list": {
-    "domains": 1,
+    "domains": 5,
     "ips": 0,
     "skipped": []
   },
@@ -305,7 +305,7 @@
     "skipped": []
   },
   "personal/personalProxy.list": {
-    "domains": 23,
+    "domains": 29,
     "ips": 0,
     "skipped": []
   }
