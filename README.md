@@ -10,6 +10,7 @@
 [Remote Rule]
 https://raw.githubusercontent.com/xiongwei-git/TProxyRules/main/Loon/personal/personalBinance.list, policy=Binance, tag=Personal Binance, enabled=true
 https://raw.githubusercontent.com/xiongwei-git/TProxyRules/main/Loon/personal/personalNodeTest.list, policy=NodeTest, tag=Personal NodeTest, enabled=true
+https://raw.githubusercontent.com/xiongwei-git/TProxyRules/main/Loon/personal/personalGlobalAI.list, policy=GlobalAI, tag=Personal GlobalAI, enabled=true
 https://raw.githubusercontent.com/xiongwei-git/TProxyRules/main/Loon/personal/personalDirect.list, policy=DIRECT, tag=Personal Direct, enabled=true
 https://raw.githubusercontent.com/xiongwei-git/TProxyRules/main/Loon/personal/personalProxy.list, policy=Available, tag=Personal Proxy, enabled=true
 https://raw.githubusercontent.com/xiongwei-git/TProxyRules/main/Loon/YouTube.list, policy=YouTube, tag=YouTube, enabled=true

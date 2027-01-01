@@ -27,3 +27,10 @@ DOMAIN,outlook.office365.com
 DOMAIN,outlook.cloud.microsoft
 
 DOMAIN-SUFFIX,zhuce.yznb.org
+
+DOMAIN-SUFFIX,tailscale.com
+DOMAIN-SUFFIX,bsky.app
+DOMAIN-SUFFIX,bsky.social
+DOMAIN-SUFFIX,bsky.network
+DOMAIN-SUFFIX,blueskyweb.xyz
+DOMAIN-SUFFIX,plc.directory
